@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Lk Ariza logo">
+  <rect width="64" height="64" rx="14" fill="#0F4C5C"/>
+  <!-- three tasks, scattered then aligned -->
+  <rect x="12" y="16" width="14" height="6" rx="3" fill="#F4A261" opacity=".55" transform="rotate(-12 19 19)"/>
+  <rect x="10" y="29" width="14" height="6" rx="3" fill="#F4A261" opacity=".75" transform="rotate(8 17 32)"/>
+  <rect x="13" y="42" width="14" height="6" rx="3" fill="#F4A261"/>
+  <!-- streamlined flow arrow -->
+  <path d="M30 45 C 40 45, 38 19, 50 19" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M44 14 L51 19 L44 24" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

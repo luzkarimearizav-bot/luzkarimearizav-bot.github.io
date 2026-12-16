@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lk Ariza | Small Business Process Consulting – Boca Raton</title>
+<meta name="description" content="I help Boca Raton small businesses organize and streamline scheduling, client intake, invoicing, follow-ups and repetitive tasks. Free 30-minute process review.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0F4C5C;      /* trust, competence, calm */
+    --teal-2:#1C6E7D;
+    --mint:#E6F2F1;      /* clarity, space */
+    --orange:#F4A261;    /* warmth, action */
+    --orange-d:#E07A2E;
+    --ink:#1F2A30;
+    --muted:#5B6B73;
+    --bg:#FAFAF7;
+    --white:#FFFFFF;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Plus Jakarta Sans",system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;background:rgba(250,250,247,.92);backdrop-filter:blur(8px);z-index:10;border-bottom:1px solid #E7ECEA}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:1.05rem;color:var(--teal)}
+  .brand img{width:38px;height:38px}
+  .brand small{display:block;font-weight:500;font-size:.72rem;color:var(--muted);letter-spacing:.02em}
+  nav a{text-decoration:none;margin-left:22px;font-weight:500;color:var(--muted);font-size:.95rem}
+  nav a:hover{color:var(--teal)}
+  .btn{display:inline-block;background:var(--orange);color:#3B1E05;font-weight:700;padding:14px 24px;border-radius:999px;text-decoration:none;transition:.2s}
+  .btn:hover{background:var(--orange-d);color:#fff}
+  .btn-ghost{background:transparent;border:2px solid var(--teal);color:var(--teal)}
+  .btn-ghost:hover{background:var(--teal);color:#fff}
+  @media(max-width:760px){nav .links{display:none}}
+
+  .hero{padding:80px 0 70px;background:linear-gradient(180deg,var(--mint) 0%,var(--bg) 100%)}
+  .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .eyebrow{display:inline-block;background:var(--white);color:var(--teal);font-weight:700;font-size:.8rem;padding:6px 14px;border-radius:999px;border:1px solid #CFE3E0;margin-bottom:18px}
+  h1{font-size:clamp(2rem,4.5vw,3.1rem);line-height:1.15;color:var(--teal);font-weight:800;margin-bottom:18px}
+  h1 .accent{color:var(--orange-d)}
+  .lead{font-size:1.12rem;color:var(--muted);max-width:560px;margin-bottom:28px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-card{background:var(--white);border-radius:var(--radius);padding:26px;box-shadow:0 20px 50px rgba(15,76,92,.12)}
+  .hero-card h3{font-size:1rem;color:var(--teal);margin-bottom:14px}
+  .check{list-style:none}
+  .check li{padding:8px 0 8px 30px;position:relative;border-bottom:1px dashed #E3EAE8;font-size:.95rem}
+  .check li:last-child{border:none}
+  .check li::before{content:"";position:absolute;left:0;top:12px;width:18px;height:18px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%230F4C5C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+
+  section{padding:76px 0}
+  .section-title{font-size:clamp(1.6rem,3vw,2.2rem);color:var(--teal);font-weight:800;margin-bottom:10px}
+  .section-sub{color:var(--muted);max-width:620px;margin-bottom:40px}
+
+  .pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .pain{background:var(--white);border-left:4px solid var(--orange);padding:18px 20px;border-radius:10px;font-weight:500}
+
+  .services{background:var(--white)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .card{background:var(--bg);border:1px solid #E7ECEA;border-radius:var(--radius);padding:26px}
+  .icon{width:46px;height:46px;border-radius:12px;background:var(--teal);display:grid;place-items:center;margin-bottom:16px}
+  .icon svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .card h3{color:var(--teal);font-size:1.1rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.95rem}
+
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;counter-reset:s}
+  .step{position:relative;padding:28px 24px 24px;background:var(--white);border-radius:var(--radius);box-shadow:0 6px 20px rgba(15,76,92,.06)}
+  .step::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:24px;width:36px;height:36px;border-radius:50%;background:var(--orange);color:#3B1E05;font-weight:800;display:grid;place-items:center}
+  .step h3{color:var(--teal);margin:6px 0 6px}
+  .step p{color:var(--muted);font-size:.95rem}
+
+  .mv{background:var(--teal);color:#fff}
+  .mv .section-title{color:#fff}
+  .mv-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .mv-box{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:30px}
+  .mv-box h3{color:var(--orange);text-transform:uppercase;letter-spacing:.08em;font-size:.85rem;margin-bottom:12px}
+  .mv-box p{font-size:1.15rem;line-height:1.55}
+  .values{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .values span{background:rgba(244,162,97,.18);color:#FFE3CC;padding:8px 16px;border-radius:999px;font-weight:600;font-size:.9rem}
+  @media(max-width:760px){.mv-grid{grid-template-columns:1fr}}
+
+  .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+  .badge-box{background:var(--mint);border-radius:var(--radius);padding:30px;text-align:center}
+  .badge-box img{width:96px;height:96px;margin-bottom:12px}
+  .badge-box strong{display:block;color:var(--teal);font-size:1.2rem}
+  .badge-box span{color:var(--muted);font-size:.92rem}
+  .creds{list-style:none;margin-top:18px}
+  .creds li{padding:6px 0 6px 22px;position:relative;color:var(--ink)}
+  .creds li::before{content:"";position:absolute;left:0;top:14px;width:10px;height:10px;border-radius:3px;background:var(--orange)}
+  @media(max-width:760px){.about-grid{grid-template-columns:1fr}}
+
+  .contact{background:linear-gradient(135deg,var(--mint),#FFF4EA)}
+  .contact-box{background:var(--white);border-radius:24px;padding:46px;text-align:center;box-shadow:0 20px 50px rgba(15,76,92,.10)}
+  .contact-box p{color:var(--muted);max-width:560px;margin:0 auto 26px}
+  .contact-meta{margin-top:22px;color:var(--muted);font-size:.95rem}
+  .contact-meta a{color:var(--teal);font-weight:600}
+
+  footer{padding:30px 0;color:var(--muted);font-size:.88rem;text-align:center}
+  .lang-toggle{display:inline-flex;border:2px solid var(--teal);border-radius:999px;overflow:hidden;margin-left:18px}
+  .lang-toggle button{border:0;background:transparent;color:var(--teal);font:700 .8rem "Plus Jakarta Sans",Arial,sans-serif;padding:7px 11px;cursor:pointer}
+  .lang-toggle button.active{background:var(--teal);color:#fff}
+  .es{display:none}
+  html.lang-es .es{display:revert}
+  html.lang-es .en{display:none}
+  @media(max-width:760px){.nav-cta{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="logo.svg" alt=""><div>Lk Ariza<small><span class="en">Small Business Operations</span><span class="es">Operaciones para Pequeñas Empresas</span></small></div></a>
+    <nav>
+      <span class="links">
+        <a href="#services"><span class="en">Services</span><span class="es">Servicios</span></a>
+        <a href="#how"><span class="en">How it works</span><span class="es">Cómo funciona</span></a>
+        <a href="#mission"><span class="en">Mission</span><span class="es">Misión</span></a>
+        <a href="#about"><span class="en">About</span><span class="es">Sobre mí</span></a>
+      </span>
+      <a class="btn nav-cta" href="#contact" style="padding:10px 18px;margin-left:22px;font-size:.9rem"><span class="en">Free review</span><span class="es">Revisión gratis</span></a>
+      <span class="lang-toggle" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="es">ES</button>
+      </span>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="en">Boca Raton · Palm Beach County · Se habla español</span><span class="es">Boca Raton · Condado de Palm Beach · We speak English</span></span>
+        <h1><span class="en">Run your business. <span class="accent">Don't let it run you.</span></span><span class="es">Dirija su negocio. <span class="accent">Que su negocio no lo dirija a usted.</span></span></h1>
+        <p class="lead"><span class="en">I help small businesses organize and streamline the way they run day to day: scheduling, client intake, invoicing, follow-ups, and the repetitive tasks that eat up the owner's time.</span><span class="es">Ayudo a pequeñas empresas a organizar y simplificar su día a día: agenda, atención de clientes nuevos, facturación, seguimiento y las tareas repetitivas que le roban el tiempo al dueño.</span></p>
+        <div class="cta-row">
+          <a class="btn" href="#contact"><span class="en">Book a free 30-minute review</span><span class="es">Reserve una revisión gratis de 30 minutos</span></a>
+          <a class="btn btn-ghost" href="#services"><span class="en">See what I do</span><span class="es">Vea lo que hago</span></a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3><span class="en">What owners get back</span><span class="es">Lo que recuperan los dueños</span></h3>
+        <ul class="check">
+          <li><span class="en">Fewer missed calls and bookings</span><span class="es">Menos llamadas y citas perdidas</span></li>
+          <li><span class="en">No more entering the same data twice</span><span class="es">No más escribir los mismos datos dos veces</span></li>
+          <li><span class="en">Invoices sent and paid on time</span><span class="es">Facturas enviadas y pagadas a tiempo</span></li>
+          <li><span class="en">Clear steps your team can follow</span><span class="es">Pasos claros que su equipo puede seguir</span></li>
+          <li><span class="en">Hours back in your week</span><span class="es">Horas libres cada semana</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 class="section-title"><span class="en">Sound familiar?</span><span class="es">¿Le suena conocido?</span></h2>
+      <p class="section-sub"><span class="en">Most small businesses don't need more software. They need a simpler way of working.</span><span class="es">La mayoría de los pequeños negocios no necesitan más programas. Necesitan una forma más sencilla de trabajar.</span></p>
+      <div class="pains">
+        <div class="pain"><span class="en">"I spend my evenings on paperwork instead of my family."</span><span class="es">"Paso las noches haciendo papeleo en vez de estar con mi familia."</span></div>
+        <div class="pain"><span class="en">"Clients fall through the cracks after the first call."</span><span class="es">"Pierdo clientes después de la primera llamada."</span></div>
+        <div class="pain"><span class="en">"Only I know how things get done around here."</span><span class="es">"Solo yo sé cómo se hacen las cosas aquí."</span></div>
+        <div class="pain"><span class="en">"I'm always chasing payments."</span><span class="es">"Siempre estoy persiguiendo pagos."</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="wrap">
+      <h2 class="section-title"><span class="en">How I help</span><span class="es">Cómo le ayudo</span></h2>
+      <p class="section-sub"><span class="en">Practical, affordable improvements built around the tools you already use: Google, QuickBooks, Square, Excel, WhatsApp, and more.</span><span class="es">Mejoras prácticas y económicas con las herramientas que ya usa: Google, QuickBooks, Square, Excel, WhatsApp y más.</span></p>
+      <div class="grid">
+        <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3><span class="en">Scheduling</span><span class="es">Agenda</span></h3><p><span class="en">Online booking, automatic reminders, and staff schedules that cut no-shows and back-and-forth calls.</span><span class="es">Reservas en línea, recordatorios automáticos y horarios del personal para reducir ausencias y llamadas de ida y vuelta.</span></p></div>
+        <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div><h3><span class="en">Client intake</span><span class="es">Clientes nuevos</span></h3><p><span class="en">Simple forms and checklists so every new client is captured, organized, and contacted fast.</span><span class="es">Formularios y listas sencillas para que cada cliente nuevo quede registrado, organizado y contactado rápido.</span></p></div>
+        <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div><h3><span class="en">Invoicing</span><span class="es">Facturación</span></h3><p><span class="en">Quotes, invoices, and payment reminders that go out on time, so cash comes in on time.</span><span class="es">Cotizaciones, facturas y recordatorios de pago que salen a tiempo, para que el dinero entre a tiempo.</span></p></div>
+        <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3><span class="en">Follow-ups</span><span class="es">Seguimiento</span></h3><p><span class="en">Automatic check-ins, review requests, and reminders so no lead or client is forgotten.</span><span class="es">Mensajes de seguimiento, solicitudes de reseñas y recordatorios automáticos para que ningún cliente se quede olvidado.</span></p></div>
+        <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div><h3><span class="en">Repetitive tasks</span><span class="es">Tareas repetitivas</span></h3><p><span class="en">Smart automation and AI for the copy-paste work that steals the owner's time.</span><span class="es">Automatización e inteligencia artificial para el trabajo de copiar y pegar que le roba tiempo al dueño.</span></p></div>
+        <div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3><span class="en">Processes &amp; SOPs</span><span class="es">Procesos y manuales</span></h3><p><span class="en">Clear, written step-by-step guides so your team can work without you having to explain everything.</span><span class="es">Guías claras paso a paso para que su equipo trabaje sin que usted tenga que explicarlo todo.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2 class="section-title"><span class="en">How it works</span><span class="es">Cómo funciona</span></h2>
+      <p class="section-sub"><span class="en">Simple, clear, and at your pace.</span><span class="es">Simple, claro y a su ritmo.</span></p>
+      <div class="steps">
+        <div class="step"><h3><span class="en">Free 30-minute review</span><span class="es">Revisión gratis de 30 minutos</span></h3><p><span class="en">We talk about one process that frustrates you. You leave with 2–3 improvements you can use right away.</span><span class="es">Hablamos de un proceso que le cause problemas. Usted se lleva 2 o 3 mejoras que puede aplicar de inmediato.</span></p></div>
+        <div class="step"><h3><span class="en">Map &amp; plan</span><span class="es">Diagnóstico y plan</span></h3><p><span class="en">I map how work really flows today, find the bottlenecks, and give you a 30-60-90 day plan with costs and expected results.</span><span class="es">Reviso cómo fluye hoy el trabajo, encuentro los cuellos de botella y le entrego un plan de 30-60-90 días con costos y resultados esperados.</span></p></div>
+        <div class="step"><h3><span class="en">Implement &amp; train</span><span class="es">Implementación y capacitación</span></h3><p><span class="en">We set up the tools and steps together, and I train your team so the improvements stick.</span><span class="es">Ponemos en marcha juntos las herramientas y los pasos, y capacito a su equipo para que las mejoras se mantengan.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mv" id="mission">
+    <div class="wrap">
+      <h2 class="section-title"><span class="en">Mission &amp; Vision</span><span class="es">Misión y Visión</span></h2>
+      <div class="mv-grid" style="margin-top:30px">
+        <div class="mv-box">
+          <h3><span class="en">Our mission</span><span class="es">Nuestra misión</span></h3>
+          <p><span class="en">To give small business owners their time back by organizing and simplifying the way their business runs, with clear processes and practical, affordable tools they can keep using on their own.</span><span class="es">Devolverles el tiempo a los dueños de pequeñas empresas organizando y simplificando la forma en que funciona su negocio, con procesos claros y herramientas prácticas y económicas que puedan seguir usando por su cuenta.</span></p>
+        </div>
+        <div class="mv-box">
+          <h3><span class="en">Our vision</span><span class="es">Nuestra visión</span></h3>
+          <p><span class="en">A community of local businesses where every owner runs their business with clarity and confidence, and has time to grow it, serve their clients, and enjoy their life.</span><span class="es">Una comunidad de negocios locales donde cada dueño dirige su empresa con claridad y confianza, y tiene tiempo para hacerla crecer, atender a sus clientes y disfrutar su vida.</span></p>
+        </div>
+      </div>
+      <div class="values">
+        <span><span class="en">Simplicity</span><span class="es">Sencillez</span></span>
+        <span><span class="en">Clarity</span><span class="es">Claridad</span></span>
+        <span><span class="en">Practical results</span><span class="es">Resultados prácticos</span></span>
+        <span><span class="en">Trust</span><span class="es">Confianza</span></span>
+        <span><span class="en">Bilingual, local service</span><span class="es">Servicio local y bilingüe</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="badge-box">
+        <img src="logo.svg" alt="Lk Ariza logo">
+        <strong>Lk Ariza</strong>
+        <span><span class="en">Industrial Engineer · MBA</span><span class="es">Ingeniera Industrial · MBA</span></span>
+      </div>
+      <div>
+        <h2 class="section-title"><span class="en">Hi, I'm Lk</span><span class="es">Hola, soy Lk</span></h2>
+        <p class="section-sub" style="margin-bottom:10px"><span class="en">I'm an industrial engineer who loves turning messy, stressful operations into simple systems that work. I've improved processes in banking, finance, and public programs, and I've run my own small business, so I know what owners face every day.</span><span class="es">Soy ingeniera industrial y me apasiona convertir operaciones desordenadas y estresantes en sistemas sencillos que funcionan. He mejorado procesos en banca, finanzas y programas públicos, y he tenido mi propio negocio, así que conozco lo que enfrentan los dueños cada día.</span></p>
+        <ul class="creds">
+          <li><span class="en">Industrial Engineer</span><span class="es">Ingeniera Industrial</span></li>
+          <li><span class="en">MBA in Finance &amp; Strategic Management, Santa Clara University</span><span class="es">MBA en Finanzas y Gerencia Estratégica, Santa Clara University</span></li>
+          <li><span class="en">Six Sigma process improvement experience</span><span class="es">Experiencia en mejora de procesos con Six Sigma</span></li>
+          <li><span class="en">Former small business owner</span><span class="es">Ex dueña de un pequeño negocio</span></li>
+          <li><span class="en">Bilingual: English &amp; Spanish</span><span class="es">Bilingüe: inglés y español</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <h2 class="section-title"><span class="en">Let's free up your time</span><span class="es">Liberemos su tiempo</span></h2>
+        <p><span class="en">Book a free 30-minute process review. We'll look at one thing that frustrates you, and you'll leave with concrete next steps, whether or not we work together.</span><span class="es">Reserve una revisión gratis de 30 minutos. Veremos algo que le esté causando problemas y saldrá con pasos concretos, trabajemos juntos o no.</span></p>
+        <a class="btn en" href="mailto:luzkarimearizav@gmail.com?subject=Free%2030-minute%20process%20review">Email me to book</a>
+        <a class="btn es" href="mailto:luzkarimearizav@gmail.com?subject=Revisi%C3%B3n%20gratis%20de%2030%20minutos">Escríbame para reservar</a>
+        <div class="contact-meta">
+          <a href="mailto:luzkarimearizav@gmail.com">luzkarimearizav@gmail.com</a><br>
+          <span class="en">Serving Boca Raton &amp; Palm Beach County · Se habla español</span><span class="es">Atendemos Boca Raton y el Condado de Palm Beach · We speak English</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Lk Ariza · <span class="en">Small Business Operations</span><span class="es">Operaciones para Pequeñas Empresas</span> · Boca Raton, FL</div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, KEY="lk-lang";
+  function setLang(l){
+    root.classList.toggle("lang-es", l==="es");
+    root.setAttribute("lang", l);
+    document.title = l==="es"
+      ? "Lk Ariza | Consultoría de procesos para pequeñas empresas – Boca Raton"
+      : "Lk Ariza | Small Business Process Consulting – Boca Raton";
+    document.querySelectorAll("[data-set-lang]").forEach(function(b){
+      b.classList.toggle("active", b.getAttribute("data-set-lang")===l);
+      b.setAttribute("aria-pressed", b.getAttribute("data-set-lang")===l);
+    });
+    try{ localStorage.setItem(KEY,l); }catch(e){}
+  }
+  var saved=null; try{ saved=localStorage.getItem(KEY); }catch(e){}
+  var param=new URLSearchParams(location.search).get("lang");
+  var initial = param || saved || ((navigator.language||"en").toLowerCase().indexOf("es")===0 ? "es" : "en");
+  setLang(initial==="es"?"es":"en");
+  document.querySelectorAll("[data-set-lang]").forEach(function(b){
+    b.addEventListener("click", function(){ setLang(b.getAttribute("data-set-lang")); });
+  });
+})();
+</script>
+</body>
+</html>
